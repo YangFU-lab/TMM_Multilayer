@@ -113,8 +113,8 @@ clear; close all;
 
 % ===== 定义多层膜结构 =====
 % 第1层：PDMS (使用您提供的函数)
-layers(1).n = @PDMS101_n;   % 您的PDMS折射率函数
-layers(1).k = @PDMS101_k;   % 您的PDMS消光系数函数
+layers(1).n = @PDMS_n;   % 您的PDMS折射率函数
+layers(1).k = @PDMS_k;   % 您的PDMS消光系数函数
 layers(1).h = 150e-6;       % 150微米
 
 % 第2层：TiO2 (使用您提供的函数)
