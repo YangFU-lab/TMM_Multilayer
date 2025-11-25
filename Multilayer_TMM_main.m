@@ -118,8 +118,8 @@ layers(1).k = @PDMS101_k;   % 您的PDMS消光系数函数
 layers(1).h = 150e-6;       % 150微米
 
 % 第2层：TiO2 (使用您提供的函数)
-layers(2).n = @TiO2_n_Perp_Palik;  % 您的TiO2折射率函数
-layers(2).k = @TiO2_k_Perp_Palik;  % 您的TiO2消光系数函数
+layers(2).n = @TiO2_n;  % 您的TiO2折射率函数
+layers(2).k = @TiO2_k;  % 您的TiO2消光系数函数
 layers(2).h = 100e-9;              % 100纳米
 
 % 第3层：SiO2 (使用您提供的函数)
